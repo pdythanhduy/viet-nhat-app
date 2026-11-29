@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const first7DaysInJapan: AdminGuide = {
     id: 'first-7-days-in-japan',
     category: 'daily-law',
-    lastVerified: '2026-07-11',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: '7 ngày đầu mới sang Nhật',
     titleJp: '来日後7日間のやること',
@@ -23,8 +23,8 @@ const first7DaysInJapan: AdminGuide = {
     legalScope: {
       jurisdiction: 'mixed',
       jurisdictionNote: 'Đăng ký địa chỉ (住居地の届出) có mốc pháp lý 14 ngày, làm tại municipal office nơi ở cùng bảo hiểm và My Number; ngân hàng, SIM và nhà ở theo yêu cầu riêng của từng nơi. Giấy tờ cần mang có thể khác nhau theo địa phương — kiểm tra nguồn chính thức của 市役所/区役所 nơi bạn ở.',
-      sourceVerifiedAt: '2026-07-11',
-      nextReviewAt: '2026-10-31',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'low',
       whenToAskExpert: [
         'Chưa có nơi ở ổn định hoặc đang ở ký túc xá tạm thời → hỏi công ty/trường và municipal office cách khai báo địa chỉ phù hợp.',
@@ -153,7 +153,7 @@ const first7DaysInJapan: AdminGuide = {
       {
         step: 3,
         title: 'Ngày 2-4: làm địa chỉ và kiểm tra bảo hiểm',
-        description: 'Nếu đã xác định nơi ở ổn định, nên đi municipal office sớm để làm địa chỉ. Nhiều việc khác sau đó sẽ phụ thuộc vào thông tin địa chỉ này.',
+        description: 'Nếu đã xác định nơi ở ổn định, nên đi municipal office sớm để làm địa chỉ. Nhiều việc khác sau đó sẽ phụ thuộc vào thông tin địa chỉ này.\n\nVề bảo hiểm y tế: Nhật đã ngừng cấp thẻ 健康保険証 kiểu cũ từ 12/2024. Khi đi khám, bạn dùng thẻ My Number đã đăng ký làm thẻ bảo hiểm (マイナ保険証); nếu chưa có thẻ My Number, nơi quản lý bảo hiểm (phường với 国民健康保険, hoặc công ty) sẽ gửi 資格確認書 để dùng thay. Thẻ My Number thường mất vài tuần đến khoảng 1 tháng mới nhận được, nên hỏi ngay tại quầy cách đi khám trong thời gian chờ.',
         documents: [
           'Thẻ cư trú',
           'Hộ chiếu',

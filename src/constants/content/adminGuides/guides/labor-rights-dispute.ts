@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const laborRightsDispute: AdminGuide = {
     id: 'labor-rights-dispute',
     category: 'daily-law',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Quyền lao động và tranh chấp với công ty',
     titleJp: '労働相談・労働審判・未払い賃金請求',
@@ -13,8 +13,8 @@ const laborRightsDispute: AdminGuide = {
     legalScope: {
       jurisdiction: 'mixed',
       jurisdictionNote: 'Quyền lao động dựa trên 労働基準法 và luật lao động cấp quốc gia, áp dụng cho mọi người làm việc tại Nhật bất kể quốc tịch; vi phạm lương/giờ làm do 労働基準監督署 xử lý, tranh chấp sa thải có thể đưa ra 労働審判 tại 地方裁判所. Lương tối thiểu khác nhau theo từng 都道府県 (mức trong guide là 令和7年度) — kiểm tra nguồn chính thức của 厚生労働省 trước khi tính số tiền đòi.',
-      sourceVerifiedAt: '2026-07-11',
-      nextReviewAt: '2026-10-31',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'high',
       whenToAskExpert: [
         'Bị sa thải hoặc bị ép ký 退職届/合意退職書 → KHÔNG ký, hỏi 総合労働相談コーナー ngay; nếu muốn đòi phục hồi hoặc 解決金, tư vấn luật sư lao động.',

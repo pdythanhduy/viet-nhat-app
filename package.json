@@ -33,6 +33,7 @@
     "bjt:seed-gap-j54": "node scripts/bjt-seed-gap-batch-j54.js",
     "git:hooks:setup": "node scripts/setup-git-hooks.js",
     "content:audit-encoding": "node scripts/content-encoding-audit.js",
+    "content:review-due": "node scripts/guide-review-due.js",
     "content:fix-encoding": "node scripts/content-encoding-audit.js --fix",
     "content:upload": "tsx scripts/upload-content.ts",
     "content:qa-admin-guides": "jest adminGuides.qa.test.ts adminGuideDatabase.test.ts --runInBand"

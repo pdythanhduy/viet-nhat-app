@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const pensionExemptionRefund: AdminGuide = {
     id: 'pension-exemption-refund',
     category: 'money',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: '年金, miễn giảm và hoàn nenkin khi về nước',
     titleJp: '年金・免除・脱退一時金の基本',
@@ -43,8 +43,8 @@ const pensionExemptionRefund: AdminGuide = {
     legalScope: {
       jurisdiction: 'national',
       jurisdictionNote: '国民年金 + 厚生年金 do 国民年金法 + 厚生年金保険法 quản lý cấp quốc gia, vận hành qua 日本年金機構 (Nenkin Kikou) + 年金事務所 địa phương. 国民年金保険料 cập nhật hàng năm (mức 年度2026 hiện hành công bố 01/04). 脱退一時金 áp dụng cho người đã đóng ≥ 6 tháng, đã mất 住民票 (rời Nhật), trong 2 năm kể từ đủ điều kiện — KHÔNG được nếu đã có 老齢年金 受給権 (tích lũy hưởng lương hưu).',
-      sourceVerifiedAt: '2026-10-16',
-      nextReviewAt: '2026-11-30',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-02-28',
       riskLevel: 'medium',
       whenToAskExpert: [
         'Đã đóng nenkin 10 năm trở lên → KHÔNG nên xin 脱退一時金 (có quyền hưởng 老齢年金 ở 65 tuổi qua 社会保障協定 — chính phủ VN-Nhật chưa có協定, nhưng có thể đi nước thứ 3) — hỏi 年金事務所 + 国際関連 専門社労士.',
@@ -141,7 +141,7 @@ const pensionExemptionRefund: AdminGuide = {
       },
       {
         question: 'Về nước rồi tôi có lấy lại hết tiền nenkin đã đóng không?',
-        answer: 'Không. 脱退一時金 không phải là "trả lại toàn bộ số tiền đã đóng". Đây là khoản tiền 1 lần theo công thức và trần của hệ thống. Trần này đã được nâng từ 5 năm (60 tháng) lên 8 năm (96 tháng) đóng từ 01/04/2026 (年金制度改正法), nên người đóng trên 5 năm nay nhận được nhiều hơn trước. 日本年金機構 cũng nhấn mạnh nếu bạn nhận 脱退一時金 thì lịch sử đóng tương ứng bị xóa, nên phải cân nhắc trước khi xin.',
+        answer: 'Không. 脱退一時金 không phải là "trả lại toàn bộ số tiền đã đóng". Đây là khoản tiền 1 lần theo công thức và trần của hệ thống. Theo trang 日本年金機構 (bảng năm tài khóa 2026), số tháng tính tiền tối đa vẫn là **60 tháng (5 năm)** — đóng lâu hơn 5 năm cũng chỉ tính 60 tháng. Ví dụ 国民年金: đóng từ 60 tháng trở lên, lần đóng cuối trong 04/2026–03/2027 → nhận 537,600 yên. 日本年金機構 cũng nhấn mạnh nếu bạn nhận 脱退一時金 thì lịch sử đóng tương ứng bị xóa, nên phải cân nhắc trước khi xin.',
       },
       {
         question: 'Thời hạn xin 脱退一時金 là bao lâu?',
@@ -166,7 +166,7 @@ const pensionExemptionRefund: AdminGuide = {
       {
         title: 'Về Việt Nam lâu dài — nhận 脱退一時金 được bao nhiêu?',
         situation: 'Tôi đóng 年金 ở Nhật được 7 năm (84 tháng), sắp về nước. Xin 脱退一時金 được bao nhiêu? Làm thế nào?',
-        answer: 'Với 84 tháng đóng (vượt qua mốc 8 năm = 96 tháng là tối đa tính từ 01/04/2026), bạn nhận theo công thức:\n**Lương đóng bình quân × 1/2 × số tháng đóng (tối đa 96 tháng)**\n\nVí dụ: nếu đóng trung bình 16,980 yên/tháng → ~710,000 yên (trước thuế khấu trừ ~20%).\n\n**Quy trình**: Xuất cảnh Nhật → đợi xử lý địa chỉ → gửi hồ sơ từ Việt Nam đến 日本年金機構 (địa chỉ ghi trong hướng dẫn) trong vòng **2 năm** sau khi đủ điều kiện. Cần:\n• Passport (bản photocopy)\n• Bankbook của tài khoản ngân hàng ở Việt Nam (chuyển khoản quốc tế)\n• 基礎年金番号通知書 hoặc ねんきん手帳\n• 脱退一時金請求書 (tải từ 日本年金機構)',
+        answer: 'Với 84 tháng đóng, bạn chỉ được tính tối đa **60 tháng (5 năm)** — đây là trần hiện hành theo 日本年金機構 (bảng năm tài khóa 2026).\n• 国民年金: phí bảo hiểm của năm đóng cuối × 1/2 × 60. Đóng cuối trong 04/2026–03/2027 → 17,920 × 1/2 × 60 = **537,600 yên**.\n• 厚生年金: lương chuẩn bình quân × tỷ lệ chi trả (theo bảng, tối đa ứng với 60 tháng); bị khấu trừ thuế 20.42%.\n\nNếu bạn đã ở Nhật gần 10 năm, hãy cân nhắc: đủ 10 năm đóng là có quyền nhận lương hưu (từ 65 tuổi), còn nhận 脱退一時金 thì lịch sử đóng bị xóa.\n\n**Quy trình**: Xuất cảnh Nhật → đợi xử lý địa chỉ → gửi hồ sơ từ Việt Nam đến 日本年金機構 (địa chỉ ghi trong hướng dẫn) trong vòng **2 năm** sau khi đủ điều kiện. Cần:\n• Passport (bản photocopy)\n• Bankbook của tài khoản ngân hàng ở Việt Nam (chuyển khoản quốc tế)\n• 基礎年金番号通知書 hoặc ねんきん手帳\n• 脱退一時金請求書 (tải từ 日本年金機構)',
       },
     ],
     counterPhrases: [
@@ -208,7 +208,7 @@ const pensionExemptionRefund: AdminGuide = {
         term: '国民年金',
         reading: 'こくみんねんきん',
         meaningVi: 'lương hưu quốc dân (cho người không thuộc 厚生年金)',
-        noteVi: 'Áp dụng cho: tự doanh, freelance, sinh viên, thất nghiệp, người làm part-time không đủ giờ. Mức 16,980円/tháng (2025; có thể thay đổi). Tự đóng qua 納付書 từ 市役所/年金事務所. KHÁC với 厚生年金 (qua công ty, theo lương).',
+        noteVi: 'Áp dụng cho: tự doanh, freelance, sinh viên, thất nghiệp, người làm part-time không đủ giờ. Mức 17,920円/tháng (năm tài khóa 2026, từ 04/2026 đến 03/2027; đổi mỗi năm). Tự đóng qua 納付書 từ 市役所/年金事務所. KHÁC với 厚生年金 (qua công ty, theo lương).',
       },
       {
         term: '厚生年金',
@@ -220,7 +220,7 @@ const pensionExemptionRefund: AdminGuide = {
         term: '脱退一時金',
         reading: 'だったいいちじきん',
         meaningVi: 'tiền có thể nhận một phần khi rời Nhật (KHÔNG phải hoàn toàn bộ)',
-        noteVi: 'Áp dụng nếu: đã đóng ≥ 6 tháng + mất 住民票 (rời Nhật) + không có 受給権 (chưa đủ điều kiện hưởng lương hưu — < 10 năm). ⚠️ Trần tính tiền đã NÂNG từ 5 năm (60 tháng) lên 8 năm (96 tháng) theo 年金制度改正法, hiệu lực từ 01/04/2026 → người đóng trên 5 năm nay được hoàn nhiều hơn. Phải xin trong 2 năm sau khi rời Nhật. Lưu ý: nếu giữ 再入国許可 và còn ý định quay lại thì chưa xin được. 厚生年金 bị trừ ~20.42% thuế khi nhận — xin hoàn qua 確定申告 với 納税管理人.',
+        noteVi: 'Áp dụng nếu: đã đóng ≥ 6 tháng + mất 住民票 (rời Nhật) + không có 受給権 (chưa đủ điều kiện hưởng lương hưu — < 10 năm). ⚠️ Số tháng tính tiền tối đa hiện vẫn là 60 tháng (5 năm). 年金制度改正法 (2025) có sửa chế độ này — điểm chính: người xuất cảnh có 再入国許可 sẽ không được xin trong thời hạn giấy phép đó — nhưng ngày áp dụng do 政令 quy định (trong vòng 4 năm từ 06/2025), chưa có hiệu lực. Kế hoạch nâng trần lên 8 năm cũng chưa áp dụng — đừng dựa vào tin "đã được 8 năm" khi tính toán. Phải xin trong 2 năm sau khi rời Nhật. Lưu ý: nếu giữ 再入国許可 và còn ý định quay lại thì chưa xin được. 厚生年金 bị trừ ~20.42% thuế khi nhận — xin hoàn qua 確定申告 với 納税管理人.',
       },
       {
         term: '免除',

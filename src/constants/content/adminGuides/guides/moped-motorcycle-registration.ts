@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const mopedMotorcycleRegistration: AdminGuide = {
     id: 'moped-motorcycle-registration',
     category: 'traffic',
-    lastVerified: '2026-08-21',
+    lastVerified: '2026-11-29',
     priority: 'normal',
     title: 'Đăng ký xe máy / xe tay ga tại Nhật',
     titleJp: '原付・新基準原付・原付二種・軽二輪の登録手続き',
@@ -14,8 +14,8 @@ const mopedMotorcycleRegistration: AdminGuide = {
       appliesFrom: '2025-04-01',
       jurisdiction: 'mixed',
       jurisdictionNote: 'Phân loại bằng lái và quy tắc chạy xe do NPA/police quản lý; tiêu chuẩn xe và 自賠責 do MLIT/GIROJ liên quan; đăng ký biển số xe ≤125cc thường do municipal office xử lý, còn 126cc trở lên do 運輸支局/自動車検査登録事務所.',
-      sourceVerifiedAt: '2026-08-21',
-      nextReviewAt: '2026-11-15',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'high',
       whenToAskExpert: [
         'Bạn định mua xe 125cc nhưng không rõ xe đó là 新基準原付 tối đa 4.0kW hay 原付二種 thông thường.',
@@ -126,7 +126,7 @@ const mopedMotorcycleRegistration: AdminGuide = {
           '在留カード',
           'Mẫu đơn đăng ký (lấy tại quầy)',
         ],
-        tip: 'Phí đăng ký 原付 không tốn nhiều, nhưng 軽自動車税 hàng năm sẽ được gửi vào tháng 5 — 原付一種: 2,000 yên/năm, 原付二種: 2,400–3,600 yên/năm. Không bỏ qua hóa đơn này.',
+        tip: 'Phí đăng ký 原付 không tốn nhiều, nhưng 軽自動車税 hàng năm sẽ được gửi vào tháng 5 — ≤50cc và 新基準原付 (≤125cc, tối đa 4.0kW): 2,000 yên/năm; 原付二種 51–90cc: 2,000 yên/năm; 91–125cc: 2,400 yên/năm. Không bỏ qua hóa đơn này.',
       },
       {
         step: 3,

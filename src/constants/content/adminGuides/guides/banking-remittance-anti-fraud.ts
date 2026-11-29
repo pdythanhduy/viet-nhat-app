@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const bankingRemittanceAntiFraud: AdminGuide = {
     id: 'banking-remittance-anti-fraud',
     category: 'money',
-    lastVerified: '2026-08-21',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Ngân hàng, chuyển tiền và chống khóa tài khoản',
     titleJp: '銀行口座・海外送金・マネロン対策の基本',
@@ -42,9 +42,9 @@ const bankingRemittanceAntiFraud: AdminGuide = {
     ],
     legalScope: {
       jurisdiction: 'national',
-      jurisdictionNote: 'Quản lý bởi 犯罪収益移転防止法 (Anti-Money-Laundering Act) + 金融商品取引法 + 資金決済法 (áp dụng cho 資金移動業者 như Wise / SBI Remit, khác 銀行法) + hướng dẫn 金融庁 (FSA). Mọi ngân hàng + dịch vụ chuyển tiền BẮT BUỘC thực hiện 本人確認 (KYC) + theo dõi giao dịch đáng ngờ (suspicious transaction) — 金融庁 yêu cầu hoàn thành biện pháp AML/CFT trước 3/2024 + kiểm tra hiệu quả liên tục từ 4/2024, nên khách hàng có thể gặp câu hỏi xác minh kỹ hơn trước đây (mục đích giao dịch, nguồn tài sản, xác nhận định kỳ). 資金決済法 sửa đổi có hiệu lực trong năm 2026 tiếp tục tăng cường AML cho dịch vụ chuyển tiền quốc tế + tài sản mã hóa — kiểm tra thông báo cập nhật của dịch vụ bạn dùng. 口座売買 / 名義貸し / cho thuê tài khoản LÀ TỘI HÌNH SỰ theo 犯罪収益移転防止法 §28 — phạt tù tối đa 3 năm hoặc phạt tiền 50万円. Người nước ngoài vi phạm có thể bị thu hồi tư cách lưu trú.',
-      sourceVerifiedAt: '2026-08-21',
-      nextReviewAt: '2026-11-30',
+      jurisdictionNote: 'Quản lý bởi 犯罪収益移転防止法 (Anti-Money-Laundering Act) + 金融商品取引法 + 資金決済法 (áp dụng cho 資金移動業者 như Wise / SBI Remit, khác 銀行法) + hướng dẫn 金融庁 (FSA). Mọi ngân hàng + dịch vụ chuyển tiền BẮT BUỘC thực hiện 本人確認 (KYC) + theo dõi giao dịch đáng ngờ (suspicious transaction) — 金融庁 yêu cầu hoàn thành biện pháp AML/CFT trước 3/2024 + kiểm tra hiệu quả liên tục từ 4/2024, nên khách hàng có thể gặp câu hỏi xác minh kỹ hơn trước đây (mục đích giao dịch, nguồn tài sản, xác nhận định kỳ). 資金決済法 sửa đổi có hiệu lực trong năm 2026 tiếp tục tăng cường AML cho dịch vụ chuyển tiền quốc tế + tài sản mã hóa — kiểm tra thông báo cập nhật của dịch vụ bạn dùng. 口座売買 / 名義貸し / cho thuê tài khoản LÀ TỘI HÌNH SỰ theo 犯罪収益移転防止法 §26 — phạt tù (拘禁刑) tối đa 3 năm hoặc phạt tiền tối đa 500万円, hoặc cả hai; làm như một "nghề" (業として) thì tối đa 5 năm / 1,000万円. Người nước ngoài vi phạm có thể bị thu hồi tư cách lưu trú.',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-02-28',
       riskLevel: 'high',
       whenToAskExpert: [
         'Tài khoản bị 凍結 (đóng băng) hoặc nhận thư yêu cầu giải trình AML → KHÔNG tự xử lý, đến ngân hàng với 本人確認 đầy đủ; nếu vẫn không thoả → tham vấn 弁護士 / 司法書士.',
@@ -185,7 +185,7 @@ const bankingRemittanceAntiFraud: AdminGuide = {
         term: '口座売買',
         reading: 'こうざばいばい',
         meaningVi: 'mua bán / cho thuê tài khoản (LÀ TỘI HÌNH SỰ)',
-        noteVi: 'Bán / cho thuê / cho mượn tài khoản, thẻ ATM, sổ, app, OTP cho người khác = vi phạm 犯罪収益移転防止法 §28. Phạt tù tối đa 3 năm hoặc 50万円. Người nước ngoài: có thể bị thu hồi tư cách lưu trú + cấm tái nhập cảnh. KHÔNG ai có lý do hợp lệ để mượn tài khoản người khác.',
+        noteVi: 'Bán / cho thuê / cho mượn tài khoản, thẻ ATM, sổ, app, OTP cho người khác = vi phạm 犯罪収益移転防止法 §26 (với tài khoản ngân hàng; tài khoản ví chuyển tiền như Wise cũng bị cấm tương tự ở §28). Phạt tù (拘禁刑) tối đa 3 năm hoặc phạt tiền tối đa 500万円, hoặc cả hai. Rủ rê / đăng quảng cáo mua tài khoản cũng bị phạt như vậy. Người nước ngoài: có thể bị thu hồi tư cách lưu trú + cấm tái nhập cảnh. KHÔNG ai có lý do hợp lệ để mượn tài khoản người khác.',
       },
       {
         term: '名義貸し',

@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const electricBikeMopedRules: AdminGuide = {
     id: 'electric-bike-moped-rules',
     category: 'traffic',
-    lastVerified: '2026-08-21',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Xe đạp điện, e-bike và moped',
     titleJp: '電動アシスト自転車・モペット・ペダル付き電動バイク',
@@ -27,8 +27,8 @@ const electricBikeMopedRules: AdminGuide = {
     legalScope: {
       jurisdiction: 'mixed',
       jurisdictionNote: 'Tiêu chuẩn 電動アシスト自転車 và phân loại moped do quy định giao thông/xe cơ giới cấp quốc gia; biển số, thuế xe nhỏ và bãi đỗ có thể phụ thuộc municipal office; xử lý vi phạm do police địa phương thực hiện.',
-      sourceVerifiedAt: '2026-08-21',
-      nextReviewAt: '2026-11-01',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'high',
       whenToAskExpert: [
         'Xe có throttle, có thể tự chạy không cần đạp, hoặc quảng cáo là フル電動自転車/モペット.',
@@ -128,7 +128,7 @@ const electricBikeMopedRules: AdminGuide = {
       {
         step: 2,
         title: 'Nếu là 電動アシスト自転車 hợp lệ',
-        description: 'Xe chỉ trợ lực lực đạp của người lái trong giới hạn luật định; trợ lực phải giảm theo tốc độ và không còn trợ lực ở 24 km/h trở lên. Nên chọn sản phẩm có 型式認定TSマーク và dùng như xe đạp: tuân thủ luật xe đạp, kiểm tra bảo hiểm xe đạp địa phương và không cải tạo motor.',
+        description: 'Xe chỉ trợ lực lực đạp của người lái trong giới hạn luật định; trợ lực phải giảm theo tốc độ và không còn trợ lực ở 24 km/h trở lên. Nên chọn sản phẩm có 型式認定TSマーク và dùng như xe đạp: tuân thủ luật xe đạp, kiểm tra bảo hiểm xe đạp địa phương và không cải tạo motor. Vì được tính là xe đạp, từ 01/04/2026 người từ 16 tuổi trở lên vi phạm (dùng điện thoại khi chạy, vượt đèn đỏ, đi ngược chiều…) có thể bị phạt 青切符 (反則金) như xe đạp thường — xem guide luật xe đạp 2026.',
         documents: [],
         tip: 'Sửa firmware, thay controller hoặc gắn throttle có thể làm xe không còn đạt chuẩn xe đạp trợ lực điện.',
       },

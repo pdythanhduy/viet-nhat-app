@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const soleProprietorKojinJigyo: AdminGuide = {
     id: 'sole-proprietor-kojin-jigyo',
     category: 'money',
-    lastVerified: '2026-08-22',
+    lastVerified: '2026-11-29',
     priority: 'normal',
     title: 'Đăng ký kinh doanh cá nhân (個人事業主)',
     titleJp: '個人事業の開業・廃業等届出書・青色申告',
@@ -13,8 +13,8 @@ const soleProprietorKojinJigyo: AdminGuide = {
     legalScope: {
       jurisdiction: 'mixed',
       jurisdictionNote: '開業届 và 青色申告 là thủ tục thuế quốc gia, nộp tại 税務署 quản lý 納税地 hoặc qua e-Tax theo hướng dẫn 国税庁; 国民健康保険, 国民年金 và 住民税 xử lý tại municipal office nơi cư trú. Việc được phép kinh doanh phụ thuộc tư cách lưu trú (ISA), không do 開業届 quyết định — kiểm tra nguồn chính thức của 国税庁/ISA trước khi bắt đầu.',
-      sourceVerifiedAt: '2026-08-22',
-      nextReviewAt: '2026-11-15',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-01-31',
       riskLevel: 'high',
       whenToAskExpert: [
         'Visa hiện tại có giới hạn hoạt động (技人国, 留学, 家族滞在...) → hỏi ISA hoặc 行政書士 trước khi bắt đầu kinh doanh.',
@@ -26,7 +26,7 @@ const soleProprietorKojinJigyo: AdminGuide = {
     heroImageCaption: '個人事業主 - nộp 開業届 và quản lý thuế khi làm freelance tại Nhật',
     whoIsThisFor: [
       'Người làm freelance, nhận dự án cá nhân, bán hàng online hoặc có thu nhập sự nghiệp (事業所得) ngoài lương công ty.',
-      'Người muốn khai báo thu nhập hợp pháp và tận dụng 青色申告特別控除 (giảm thuế tối đa 65 vạn yên/năm).',
+      'Người muốn khai báo thu nhập hợp pháp và tận dụng 青色申告特別控除 (trừ tối đa 65 vạn yên/năm vào thu nhập chịu thuế; từ năm thuế 2027 tối đa 75 vạn).',
       'Người nước ngoài đang ở Nhật theo tư cách lưu trú cho phép hoạt động kinh doanh — lưu ý: một số tư cách có hạn chế, kiểm tra trước.',
     ],
     whenToDo: [
@@ -96,7 +96,7 @@ const soleProprietorKojinJigyo: AdminGuide = {
       {
         step: 3,
         title: 'Nộp 青色申告承認申請書 — mở quyền lợi thuế lớn',
-        description: '青色申告 là chế độ kế toán nâng cao cho 個人事業主, mang lại lợi ích thuế đáng kể:\n\n• 青色申告特別控除: nếu dùng kế toán kép (複式簿記) và nộp qua e-Tax → được trừ thẳng 65 vạn yên khỏi thu nhập chịu thuế mỗi năm. Nếu nộp giấy: 55 vạn yên. Kế toán đơn giản hơn (簡易帳簿): 10 vạn yên.\n• Chuyển lỗ: nếu năm nay lỗ, có thể chuyển sang bù trừ với lợi nhuận 3 năm tiếp theo.\n• Khấu hao nhanh: một số tài sản kinh doanh được khấu hao toàn bộ trong năm mua (30 vạn yên/món với điều kiện nhất định).\n\nHạn nộp theo 国税庁: nếu ngày mở từ 01/01 đến 15/01 thì hạn là 15/03; nếu mở từ 16/01 trở đi thì trong vòng 2 tháng từ ngày mở.',
+        description: '青色申告 là chế độ kế toán nâng cao cho 個人事業主, mang lại lợi ích thuế đáng kể:\n\n• 青色申告特別控除: nếu dùng kế toán kép (複式簿記) và nộp qua e-Tax → được trừ thẳng 65 vạn yên khỏi thu nhập chịu thuế mỗi năm. Nếu nộp giấy: 55 vạn yên. Kế toán đơn giản hơn (簡易帳簿): 10 vạn yên.\n  ⚠️ Từ năm thuế 2027 (khai vào 2028), 国税庁 đổi mức: tối đa **75 vạn** (kế toán kép + e-Tax + lưu sổ sách điện tử đạt chuẩn 優良な電子帳簿 hoặc デジタルシームレス), **65 vạn** (kế toán kép + e-Tax), hoặc **10 vạn**. Mức 55 vạn cho nộp giấy không còn. Người có doanh thu năm-trước-nữa trên 1,000 vạn yên sẽ không được dùng mức 10 vạn.\n• Chuyển lỗ: nếu năm nay lỗ, có thể chuyển sang bù trừ với lợi nhuận 3 năm tiếp theo.\n• Khấu hao nhanh: một số tài sản kinh doanh được khấu hao toàn bộ trong năm mua (青色申告者: tài sản dưới 40 vạn yên/món nếu mua từ 01/04/2026 — trước đó là dưới 30 vạn; tổng tối đa 300 vạn yên/năm; áp dụng đến 31/03/2029).\n\nHạn nộp theo 国税庁: nếu ngày mở từ 01/01 đến 15/01 thì hạn là 15/03; nếu mở từ 16/01 trở đi thì trong vòng 2 tháng từ ngày mở.',
         documents: [
           '青色申告承認申請書 (mẫu tải tại 国税庁)',
           'Số My Number',

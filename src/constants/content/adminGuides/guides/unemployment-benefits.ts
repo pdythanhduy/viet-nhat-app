@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const unemploymentBenefits: AdminGuide = {
     id: 'unemployment-benefits',
     category: 'money',
-    lastVerified: '2026-08-22',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Trợ cấp thất nghiệp (失業給付)',
     titleJp: '失業給付・雇用保険の受給手続き',
@@ -13,8 +13,8 @@ const unemploymentBenefits: AdminGuide = {
     legalScope: {
       jurisdiction: 'national',
       jurisdictionNote: '失業給付 (基本手当) thuộc chế độ 雇用保険 cấp quốc gia do 厚生労働省 quản lý, thủ tục làm tại ハローワーク nơi cư trú — điều kiện, thời gian chờ (給付制限) và số ngày nhận áp dụng chung toàn quốc. Cải cách 01/04/2025 rút thời gian chờ của 自己都合 xuống 1 tháng; quy định có thể tiếp tục thay đổi — kiểm tra nguồn chính thức của ハローワーク/厚生労働省 trước khi nộp.',
-      sourceVerifiedAt: '2026-08-22',
-      nextReviewAt: '2026-11-15',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-04-30',
       riskLevel: 'high',
       whenToAskExpert: [
         'Lý do nghỉ trên 離職票 ghi 自己都合 nhưng thực tế bị ép nghỉ hoặc hết hợp đồng (雇い止め) → hỏi ハローワーク hoặc 総合労働相談コーナー trước khi ký xác nhận.',
@@ -74,7 +74,7 @@ const unemploymentBenefits: AdminGuide = {
       {
         step: 3,
         title: 'Chờ qua thời gian chờ (給付制限)',
-        description: '- 自己都合 (tự xin nghỉ): 7 ngày chờ bắt buộc + thêm **1 tháng** (áp dụng từ khi cải cách có hiệu lực 01/04/2025 — trước đó là 2 tháng). Nếu đã tự nghỉ việc không có lý do chính đáng từ 2 lần trở lên trong 5 năm gần nhất: vẫn giữ mức 3 tháng như cũ.\n- 会社都合 (bị sa thải, hết hạn hợp đồng): chỉ chờ 7 ngày rồi nhận ngay.\nTrong thời gian chờ không nhận được tiền nhưng vẫn phải tiếp tục tìm việc.',
+        description: '- 自己都合 (tự xin nghỉ): 7 ngày chờ bắt buộc + thêm **1 tháng** (áp dụng từ khi cải cách có hiệu lực 01/04/2025 — trước đó là 2 tháng). Nếu đã tự nghỉ việc không có lý do chính đáng từ 2 lần trở lên trong 5 năm gần nhất: vẫn giữ mức 3 tháng như cũ. Bị sa thải vì lỗi nghiêm trọng của bản thân (重責解雇) cũng bị chờ 3 tháng.\n- 会社都合 (bị sa thải, hết hạn hợp đồng): chỉ chờ 7 ngày rồi nhận ngay.\nTrong thời gian chờ không nhận được tiền nhưng vẫn phải tiếp tục tìm việc.',
         documents: [],
         tip: 'Bị sa thải do công ty phá sản hoặc lý do bất khả kháng có thể được xếp loại 特定受給資格者 — hưởng chế độ tốt hơn và không bị thêm 1–3 tháng chờ. Ngoài ra, nếu tham gia khóa đào tạo nghề được ハローワーク chỉ định trong thời gian chờ, có thể được miễn hoàn toàn phần chờ thêm này (chỉ còn 7 ngày 待期期間).',
       },
@@ -109,7 +109,7 @@ const unemploymentBenefits: AdminGuide = {
       },
       {
         question: 'Trợ cấp được bao nhiêu và bao lâu?',
-        answer: 'Mức trợ cấp khoảng 50–80% lương ngày trung bình (lương càng cao thì tỷ lệ càng thấp). Thời gian nhận: 90–330 ngày tùy theo tuổi, số năm đóng và lý do nghỉ — kiểm tra cụ thể tại ハローワーク.',
+        answer: 'Mức trợ cấp khoảng 50–80% lương ngày trung bình (lương càng cao thì tỷ lệ càng thấp). Thời gian nhận: 90–360 ngày tùy theo tuổi, số năm đóng và lý do nghỉ (mức 360 ngày dành cho người khó tìm việc như người khuyết tật) — kiểm tra cụ thể tại ハローワーク.',
       },
       {
         question: 'Tìm được việc mới trước khi hết trợ cấp thì sao?',

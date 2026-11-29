@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const motorcycleVoluntaryInsurance: AdminGuide = {
     id: 'motorcycle-voluntary-insurance',
     category: 'traffic',
-    lastVerified: '2026-07-11',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Bảo hiểm xe máy tự nguyện (任意保険)',
     titleJp: 'バイク・原付の任意保険・ファミリーバイク特約',
@@ -13,8 +13,8 @@ const motorcycleVoluntaryInsurance: AdminGuide = {
     legalScope: {
       jurisdiction: 'national',
       jurisdictionNote: '自賠責保険 là bảo hiểm bắt buộc theo luật quốc gia với mức trần bồi thường cố định; 任意保険 và ファミリーバイク特約 là hợp đồng tự nguyện, điều kiện và phí do từng công ty bảo hiểm quy định. Mức trần và phí có thể thay đổi — kiểm tra nguồn chính thức và điều khoản hợp đồng trước khi mua.',
-      sourceVerifiedAt: '2026-07-11',
-      nextReviewAt: '2026-10-31',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'low',
       whenToAskExpert: [
         'Xảy ra tai nạn có thương vong hoặc bị yêu cầu bồi thường lớn → gọi 110/119, báo công ty bảo hiểm ngay, không tự nhận lỗi hay ký giấy; cân nhắc tư vấn luật sư.',

@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const specificResidenceCardMyNumber2026: AdminGuide = {
   id: 'specific-residence-card-my-number-2026',
   category: 'immigration',
-  lastVerified: '2026-10-16',
+  lastVerified: '2026-11-29',
   priority: 'normal',
   title: 'Thẻ cư trú hợp nhất My Number Card — 特定在留カード (đang cấp từ 14/06/2026)',
   titleJp: '特定在留カード — 在留カードとマイナンバーカードの一体化',
@@ -28,8 +28,8 @@ const specificResidenceCardMyNumber2026: AdminGuide = {
     jurisdiction: 'national',
     jurisdictionNote:
       'ISA (出入国在留管理庁) quản — luật 出入国管理及び難民認定法 + 行政手続における特定の個人を識別するための番号の利用等に関する法律 (My Number Law). Triển khai: ISA cấp 特定在留カード, 市役所/J-LIS cấp My Number functions cho thẻ. Đã vận hành thực tế từ 14/06/2026 (nhận hồ sơ từ 15/06/2026) — quy định chi tiết theo nguồn ISA: 特定在留カード等交付申請 (https://www.moj.go.jp/isa/tokutei.html). Chính sách vẫn đang trong giai đoạn vận hành, có thể cập nhật thêm (đặc biệt cho nhóm trẻ em / người chưa có My Number Card).',
-    sourceVerifiedAt: '2026-08-21',
-    nextReviewAt: '2026-11-15',
+    sourceVerifiedAt: '2026-11-29',
+    nextReviewAt: '2027-02-28',
     riskLevel: 'high',
     whenToAskExpert: [
       'Bạn nghe thông tin mạng xã hội hoặc môi giới nói "phải đổi 特定在留カード ngay" hoặc "không đổi sẽ bị deport" — KIỂM TRA với ISA trực tiếp.',
@@ -86,10 +86,10 @@ const specificResidenceCardMyNumber2026: AdminGuide = {
   estimatedTime:
     'KHÔNG có một mốc chung cho thủ tục chính (gia hạn / đổi tư cách theo thời gian chuẩn của thủ tục đó). RIÊNG phần cấp 特定在留カード: theo ISA, cần thêm khoảng 2 TUẦN trở lên để xử lý — KHÔNG cấp ngay trong ngày tại quầy như thẻ 在留カード thường. Sau khi nhận thẻ: kích hoạt My Number functions tại 市役所 ~30 phút–1 giờ.',
   fees: [
-    'Theo ISA (trang tokutei.html, xác nhận tại 2026-08-21): lần xin 特定在留カード ĐẦU TIÊN cùng một thủ tục đủ điều kiện sau 14/06/2026 thường MIỄN PHÍ (đi kèm phí của thủ tục chính — vd 在留期間更新: hồ sơ tiếp nhận từ 01/10/2026 tính theo thời hạn được cấp, 10,000–75,000円 quầy / 10,000–65,000円 online; hồ sơ tiếp nhận đến 30/09/2026 là 6,000円 / 5,500円 — xem guide visa-fee-increase-2025-2026).',
-    'Từ lần sau (đổi lại / cấp lại thêm 特定在留カード ngoài phí thủ tục chính): phí tại 入管 khoảng 1,900円 (2,600円 nếu nhận qua bưu điện), cộng phí phía J-LIS/市役所 khoảng 600–800円 cho phần chức năng My Number — một số trường hợp chỉ phải trả một trong hai loại phí. Số chính xác tùy loại thủ tục — hỏi tại quầy trước khi nộp.',
+    'Phí thủ tục chính vẫn tính riêng — vd 在留期間更新: hồ sơ tiếp nhận từ 01/10/2026 tính theo thời hạn được cấp, 10,000–75,000円 quầy / 10,000–65,000円 online (xem guide visa-fee-increase-2025-2026).',
+    'Phí riêng cho 特定在留カード theo hướng dẫn ISA: phí ISA 1,900円 (nộp bằng 収入印紙; 2,600円 nếu xin gửi thẳng thẻ về nhà — 直送) + phí J-LIS 600円 (800円 nếu kèm 電子証明書). Có trường hợp không mất phí ISA (vd xin kèm khi đổi thẻ theo nguyện vọng) hoặc không mất phí J-LIS (vd đi kèm hồ sơ 永住 theo hướng dẫn mới) — hỏi tại quầy trước khi nộp vì mức phí tùy thủ tục đi kèm.',
     'My Number Card riêng (nếu chưa có, không đổi sang 特定在留カード): vẫn MIỄN PHÍ tại 市役所.',
-    'Cấp lại 在留カード thường khi mất: ~1,000–2,000円 (theo quy định hiện hành).',
+    'Cấp lại 在留カード thường khi mất / bị trộm / hư hỏng: không mất phí theo ISA (xem guide lost-residence-card). Đổi thẻ theo nguyện vọng cá nhân (交換希望) mới có phí.',
     'LƯU Ý: từ hồ sơ nộp 01/10/2026, phí 在留期間更新 / 在留資格変更 tính theo thời hạn được cấp (online 10,000–65,000円) — xem guide [[visa-fee-increase-2025-2026]].',
     'Phí cụ thể — luôn tham khảo trang ISA (https://www.moj.go.jp/isa/tokutei.html) + 市役所 tại ngày nộp vì có thể điều chỉnh.',
   ],

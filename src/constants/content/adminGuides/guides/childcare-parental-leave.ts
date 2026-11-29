@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const childcareParentalLeave: AdminGuide = {
     id: 'childcare-parental-leave',
     category: 'daily-law',
-    lastVerified: '2026-08-22',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Nghỉ sinh và nghỉ nuôi con (育児休業)',
     titleJp: '育児休業・産後パパ育休・育児休業給付金',
@@ -13,8 +13,8 @@ const childcareParentalLeave: AdminGuide = {
     legalScope: {
       jurisdiction: 'national',
       jurisdictionNote: 'Quyền nghỉ nuôi con dựa trên 育児・介護休業法 (cấp quốc gia, sửa đổi 2022–2025); 育児休業給付金 và 出生後休業支援給付金 chi từ 雇用保険 qua ハローワーク, do công ty nộp hồ sơ thay. Quy định nội bộ từng công ty và việc gia hạn (cần 不承諾通知書 nhà trẻ từ phường) có thể khác nhau — kiểm tra nguồn chính thức của 厚生労働省/ハローワーク trước khi nộp.',
-      sourceVerifiedAt: '2026-08-22',
-      nextReviewAt: '2026-11-15',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-04-30',
       riskLevel: 'high',
       whenToAskExpert: [
         'Công ty từ chối cho nghỉ, gây áp lực hoặc xử lý bất lợi → liên hệ 都道府県労働局 雇用環境・均等部 (室).',
@@ -59,7 +59,7 @@ const childcareParentalLeave: AdminGuide = {
     faq: [
       {
         question: '育児休業給付金 nhận được bao nhiêu?',
-        answer: '厚生労働省 công bố mức hiện hành: 67% lương trước khi nghỉ trong 180 ngày đầu, 50% từ ngày 181 trở đi. Từ 2025-04-01 có thêm 出生後休業支援給付金: nếu cả cha và mẹ cùng nghỉ ≥14 ngày trong vòng 8 tuần sau sinh (16 tuần nếu mẹ nghỉ sản), được cộng thêm 13% → tổng ≈ 80% lương gross (xấp xỉ 100% lương ròng take-home), áp dụng tối đa 28 ngày. Kiểm tra bảng tính mới nhất trên trang ハローワーク.',
+        answer: '厚生労働省 công bố mức hiện hành: 67% lương trước khi nghỉ trong 180 ngày đầu, 50% từ ngày 181 trở đi. Từ 2025-04-01 có thêm 出生後休業支援給付金: nếu cả cha và mẹ cùng nghỉ ≥14 ngày trong vòng 8 tuần sau sinh (16 tuần nếu mẹ nghỉ sản), được cộng thêm 13% → tổng ≈ 80% lương gross (xấp xỉ 100% lương ròng take-home), áp dụng tối đa 28 ngày. Kiểm tra bảng tính mới nhất trên trang ハローワーク.\n\nSau khi đi làm lại, nếu bạn rút ngắn giờ làm để chăm con dưới 2 tuổi, có thể nhận thêm 育児時短就業給付金 (từ 04/2025): khoảng 10% tiền lương được trả trong tháng làm giờ rút ngắn. Công ty làm hồ sơ qua ハローワーク.',
       },
       {
         question: 'Hợp đồng thời hạn có được nghỉ không?',
@@ -71,7 +71,7 @@ const childcareParentalLeave: AdminGuide = {
       },
       {
         question: 'Sau khi nghỉ, có thể xin gia hạn không?',
-        answer: 'Có — nếu không tìm được chỗ nhà trẻ, có thể gia hạn đến 1 năm 6 tháng, và thêm đến 2 tuổi nếu vẫn chưa có chỗ. Cần có 不承諾通知書 (giấy từ chối nhà trẻ) từ phường khi xin gia hạn.',
+        answer: 'Có — nếu không tìm được chỗ nhà trẻ, có thể gia hạn đến 1 năm 6 tháng, và thêm đến 2 tuổi nếu vẫn chưa có chỗ. Từ 04/2025, khi xin gia hạn trợ cấp phải nộp đủ 3 giấy: 延長事由認定申告書 (tờ khai lý do gia hạn), bản sao đơn đăng ký nhà trẻ đã nộp cho phường, và giấy phường báo không có chỗ (入所保留通知書 / 不承諾通知書). ハローワーク xem xét bạn có thực sự muốn gửi con đi nhà trẻ để quay lại làm việc hay không — chỉ nộp đơn "cho có" để được gia hạn sẽ không được chấp nhận.',
       },
     ],
     officialLinks: [

@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const divorceCustodyNameResidence: AdminGuide = {
     id: 'divorce-custody-name-residence',
     category: 'daily-law',
-    lastVerified: '2026-08-21',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Ly hôn, nuôi con và giấy tờ cư trú',
     titleJp: '離婚・親権・氏名変更・在留手続き',
@@ -44,8 +44,8 @@ const divorceCustodyNameResidence: AdminGuide = {
     legalScope: {
       jurisdiction: 'mixed',
       jurisdictionNote: '離婚 do 民法 + 戸籍法 + 家事事件手続法 quản lý toàn quốc. SỬA ĐỔI LỚN có hiệu lực 01/04/2026: 民法 cho phép 共同親権 (cả hai cha mẹ giữ 親権) sau ly hôn — trước đó chỉ một bên. ISA quản lý visa-related notification theo 入管法 §19-16. 家庭裁判所 (Family Court) xét tranh chấp 親権 / 養育費 / 面会交流 + 子の氏の変更許可. Quyết định cá nhân phụ thuộc tổng thể hoàn cảnh + lợi ích trẻ + đánh giá tòa — KHÔNG có công thức. Người nước ngoài còn phải xem luật của nước mang quốc tịch (Việt Nam: Luật Hôn nhân Gia đình 2014) — vấn đề song pháp lý phức tạp, cần 弁護士 chuyên 国際家事.',
-      sourceVerifiedAt: '2026-08-21',
-      nextReviewAt: '2026-10-31',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-02-28',
       riskLevel: 'high',
       whenToAskExpert: [
         'Có DV / bạo lực gia đình / đe doạ / bị giữ giấy tờ → KHÔNG tự xử lý. Liên hệ ngay 配偶者暴力相談支援センター 0570-0-55210, hoặc gọi 110 / 警察 #9110 (cyber stalking). Trung tâm hỗ trợ phụ nữ VN tại Nhật cũng có thể giới thiệu shelter.',
@@ -204,7 +204,7 @@ const divorceCustodyNameResidence: AdminGuide = {
         term: '養育費',
         reading: 'よういくひ',
         meaningVi: 'tiền nuôi dưỡng con (do bên không sống cùng trả)',
-        noteVi: 'Bên không sống cùng con trả cho bên nuôi trực tiếp. Mức theo bảng 養育費算定表 của 家庭裁判所 dựa trên thu nhập cả 2 bên + tuổi con. Để bảo đảm thực thi: ghi vào 公正証書 hoặc 調停調書 — KHÔNG ghi giấy thường = khó kiện. Không trả: bên nhận có thể yêu cầu 差押 (siết tài sản) qua tòa.',
+        noteVi: 'Bên không sống cùng con trả cho bên nuôi trực tiếp. Mức theo bảng 養育費算定表 của 家庭裁判所 dựa trên thu nhập cả 2 bên + tuổi con. Để bảo đảm thực thi: ghi vào 公正証書 hoặc 調停調書 — KHÔNG ghi giấy thường = khó kiện. Không trả: bên nhận có thể yêu cầu 差押 (siết tài sản) qua tòa.\n\nMới từ 01/04/2026: nếu ly hôn từ ngày này mà CHƯA thỏa thuận 養育費, người đang trực tiếp chăm con có thể đòi **法定養育費** — 2 vạn yên/tháng cho mỗi con, tính từ ngày ly hôn cho đến khi hai bên thỏa thuận xong hoặc con đủ 18 tuổi. Đây chỉ là mức tạm thời tối thiểu, nên vẫn cần thỏa thuận mức đúng theo 算定表. Luật mới cũng cho tiền 養育費 quyền ưu tiên (先取特権) nên dễ yêu cầu siết tài sản hơn, kể cả khi chưa có 公正証書 (trong giới hạn luật định).',
       },
       {
         term: '面会交流',

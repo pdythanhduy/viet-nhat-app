@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const residenceCardValidity: AdminGuide = {
     id: 'residence-card-validity',
     category: 'immigration',
-    lastVerified: '2026-08-21',
+    lastVerified: '2026-11-29',
     priority: 'normal',
     title: 'Gia hạn hiệu lực thẻ cư trú',
     titleJp: '在留カードの有効期間の更新申請',
@@ -40,8 +40,8 @@ const residenceCardValidity: AdminGuide = {
       appliesFrom: '2026-06-14',
       jurisdiction: 'national',
       jurisdictionNote: 'Áp dụng theo hệ thống của ISA trên toàn Nhật; nơi nộp phụ thuộc địa chỉ cư trú và loại thủ tục.',
-      sourceVerifiedAt: '2026-08-21',
-      nextReviewAt: '2026-11-01',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-02-28',
       riskLevel: 'high',
       whenToAskExpert: [
         'Thẻ cư trú sắp hết hạn nhưng bạn không chắc là gia hạn thẻ vật lý hay gia hạn thời hạn lưu trú.',

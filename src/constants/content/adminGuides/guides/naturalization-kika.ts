@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const naturalizationKika: AdminGuide = {
     id: 'naturalization-kika',
     category: 'immigration',
-    lastVerified: '2026-08-21',
+    lastVerified: '2026-11-29',
     priority: 'normal',
     title: 'Nhập quốc tịch Nhật (帰化申請)',
     titleJp: '帰化許可申請',
@@ -42,8 +42,8 @@ const naturalizationKika: AdminGuide = {
     legalScope: {
       jurisdiction: 'national',
       jurisdictionNote: '帰化 là thủ tục quốc tịch theo 国籍法 và thẩm quyền 法務大臣; hồ sơ thực tế, đặt lịch tư vấn và danh sách giấy tờ do 法務局/地方法務局 nơi cư trú hướng dẫn theo từng người.',
-      sourceVerifiedAt: '2026-08-21',
-      nextReviewAt: '2026-11-01',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-02-28',
       riskLevel: 'high',
       whenToAskExpert: [
         'Bạn có nợ/trễ thuế, 年金, bảo hiểm, vi phạm giao thông hoặc lịch sử cư trú/xuất nhập cảnh phức tạp.',
@@ -108,7 +108,7 @@ const naturalizationKika: AdminGuide = {
     faq: [
       {
         question: 'Điều kiện cư trú cơ bản theo luật là gì?',
-        answer: 'Theo 国籍法 第5条, điều kiện chung tối thiểu là có địa chỉ tại Nhật liên tục từ 5 năm trở lên và cư trú hợp pháp. Tuy nhiên, các 法務局 cũng đánh giá tổng thể việc hòa nhập xã hội Nhật, tiếng Nhật, thuế, bảo hiểm và hành vi; Tokyo 法務局 bản cập nhật 2026/04/01 còn nêu yếu tố 10 năm trở lên ở Nhật như một điểm hòa nhập cần chú ý. Đây không phải cách nói “luật đã đổi từ 5 năm thành 10 năm” cho mọi hồ sơ.',
+        answer: 'Theo 国籍法 第5条, điều kiện chung tối thiểu là có địa chỉ tại Nhật liên tục từ 5 năm trở lên và cư trú hợp pháp. Luật chưa sửa, nhưng 法務省 đã siết **cách xét** từ 01/04/2026 (công bố tại họp báo Bộ trưởng 27/03/2026): về nguyên tắc 法務局 xem người xin đã ở Nhật **khoảng 10 năm trở lên** hay chưa, giống mức của 永住. Kiểm tra thuế cũng được mở rộng (thường xem **5 năm** gần nhất) và bảo hiểm xã hội/年金 (thường xem **2 năm** gần nhất). Vì vậy nếu bạn mới ở Nhật 5–9 năm, khả năng được duyệt thấp hơn trước rất nhiều. Trường hợp kết hôn với người Nhật (簡易帰化) được áp dụng thế nào chưa được công bố rõ — hồ sơ đang chờ xét cũng có thể bị xét theo cách mới. Hãy hỏi 法務局 nơi cư trú trước khi chuẩn bị giấy tờ.',
       },
       {
         question: 'Vợ/chồng là người Nhật có được rút ngắn điều kiện không?',
@@ -176,7 +176,7 @@ const naturalizationKika: AdminGuide = {
         term: '住居要件',
         reading: 'じゅうきょようけん',
         meaningVi: 'điều kiện cư trú',
-        noteVi: 'Theo 国籍法 §5: 5 năm cư trú liên tục + trong đó 3 năm là 在留資格 cho phép làm việc. Rút ngắn nếu kết hôn với người Nhật (3 năm cư trú + 3 năm hôn nhân, hoặc 1 năm cư trú + 3 năm hôn nhân). Sinh ở Nhật / có cha mẹ là người Nhật cũ → quy định riêng.',
+        noteVi: 'Theo 国籍法 §5: 5 năm cư trú liên tục (thực tế 法務局 thường xem thêm có ít nhất 3 năm đi làm với tư cách lưu trú cho phép làm việc). ⚠️ Từ 01/04/2026, cách xét đã siết: về nguyên tắc cần ở Nhật khoảng 10 năm trở lên. Rút ngắn nếu kết hôn với người Nhật (3 năm cư trú + 3 năm hôn nhân, hoặc 1 năm cư trú + 3 năm hôn nhân). Sinh ở Nhật / có cha mẹ là người Nhật cũ → quy định riêng.',
       },
       {
         term: '生計要件',
@@ -201,7 +201,7 @@ const naturalizationKika: AdminGuide = {
       {
         step: 1,
         title: 'Kiểm tra điều kiện cơ bản theo 国籍法 và hướng dẫn 法務局',
-        description: '**Điều kiện chung (国籍法 第5条):**\n\n| Điều kiện | Nội dung cần kiểm tra |\n|---|---|\n| 住所条件 | Có địa chỉ tại Nhật liên tục từ 5 năm trở lên và cư trú hợp pháp |\n| 能力条件 | Từ 18 tuổi trở lên và đã thành niên theo luật quốc tịch hiện tại |\n| 素行条件 | Hành vi tốt: không vi phạm nghiêm trọng, thuế/bảo hiểm/年金 và giao thông được đánh giá tổng thể |\n| 生計条件 | Có khả năng tự duy trì sinh hoạt hoặc cùng gia đình duy trì sinh hoạt ổn định |\n| 重国籍防止 | Về nguyên tắc phải mất hoặc từ bỏ quốc tịch nước ngoài khi nhập quốc tịch Nhật |\n| 憲法遵守 | Không tham gia/chủ trương phá hoại Hiến pháp hoặc chính phủ Nhật bằng bạo lực |\n| 日本語・社会融和 | 法務局 đánh giá khả năng tiếng Nhật và mức độ hòa nhập; 東京法務局 bản 2026/04/01 nêu thêm yếu tố 10 năm trở lên ở Nhật như điểm cần chú ý |\n\n**Điểm quan trọng:** 国籍法 vẫn ghi điều kiện địa chỉ chung là 5 năm trở lên. Không ghi trong app thành “luật đã đổi thành 10 năm”. Với từng hồ sơ, hãy dùng danh sách và nhận định của 法務局 nơi cư trú.',
+        description: '**Điều kiện chung (国籍法 第5条):**\n\n| Điều kiện | Nội dung cần kiểm tra |\n|---|---|\n| 住所条件 | Có địa chỉ tại Nhật liên tục từ 5 năm trở lên và cư trú hợp pháp |\n| 能力条件 | Từ 18 tuổi trở lên và đã thành niên theo luật quốc tịch hiện tại |\n| 素行条件 | Hành vi tốt: không vi phạm nghiêm trọng, thuế/bảo hiểm/年金 và giao thông được đánh giá tổng thể |\n| 生計条件 | Có khả năng tự duy trì sinh hoạt hoặc cùng gia đình duy trì sinh hoạt ổn định |\n| 重国籍防止 | Về nguyên tắc phải mất hoặc từ bỏ quốc tịch nước ngoài khi nhập quốc tịch Nhật |\n| 憲法遵守 | Không tham gia/chủ trương phá hoại Hiến pháp hoặc chính phủ Nhật bằng bạo lực |\n| 日本語・社会融和 | 法務局 đánh giá khả năng tiếng Nhật và mức độ hòa nhập |\n\n**Điểm quan trọng (từ 01/04/2026):** 国籍法 vẫn ghi 5 năm, nhưng 法務省 đã siết cách xét: về nguyên tắc cần ở Nhật **khoảng 10 năm trở lên**; thuế thường được kiểm tra **5 năm**, bảo hiểm xã hội/年金 **2 năm** gần nhất. Đây là tiêu chuẩn vận hành, không phải luật mới — 法務局 vẫn xét từng hồ sơ, nên hãy hỏi 法務局 nơi cư trú trước khi nộp.',
         documents: ['Thẻ cư trú — kiểm tra 在留資格 và thời hạn', 'Hộ chiếu và lịch sử xuất nhập cảnh', 'Giấy tờ thuế, bảo hiểm, 年金 theo danh sách 法務局'],
         tip: 'Nếu chưa chắc đủ điều kiện, đặt lịch tư vấn 法務局 trước. Danh sách giấy tờ trên mạng chỉ là tham khảo; hồ sơ 帰化 thay đổi theo quốc tịch, gia đình, nghề nghiệp và nơi cư trú.',
       },

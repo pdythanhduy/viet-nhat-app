@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const first90DaysInJapan: AdminGuide = {
     id: 'first-90-days-in-japan',
     category: 'daily-law',
-    lastVerified: '2026-07-11',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: '90 ngày đầu ở Nhật',
     titleJp: '来日後90日間の生活立ち上げチェック',
@@ -21,8 +21,8 @@ const first90DaysInJapan: AdminGuide = {
     legalScope: {
       jurisdiction: 'mixed',
       jurisdictionNote: 'Guide tổng rà 3 tháng đầu: cư trú, bảo hiểm, My Number, công việc/học tập và tài chính — mỗi mảng do cơ quan khác nhau quản lý (ISA, municipal office, công ty/trường). Khi đổi việc, nghỉ việc, chuyển nhà hoặc nghỉ học, nghĩa vụ thông báo có thể phát sinh — kiểm tra nguồn chính thức thay vì tự đoán.',
-      sourceVerifiedAt: '2026-07-11',
-      nextReviewAt: '2026-10-31',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'low',
       whenToAskExpert: [
         'Có thay đổi lớn (đổi việc, nghỉ việc, chuyển nhà, nghỉ học) → kiểm tra nghĩa vụ thông báo với ISA và municipal office.',

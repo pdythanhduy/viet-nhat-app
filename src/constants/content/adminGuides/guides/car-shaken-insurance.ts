@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const carShakenInsurance: AdminGuide = {
     id: 'car-shaken-insurance',
     category: 'license',
-    lastVerified: '2026-07-11',
+    lastVerified: '2026-11-29',
     priority: 'normal',
     title: 'Đăng kiểm xe (車検) và bảo hiểm ô tô',
     titleJp: '自動車車検・自賠責保険・任意保険',
@@ -27,8 +27,8 @@ const carShakenInsurance: AdminGuide = {
     legalScope: {
       jurisdiction: 'national',
       jurisdictionNote: '車検 do 国土交通省 (MLIT) quy định, làm tại 運輸支局/自動車検査登録事務所 hoặc 指定自動車整備工場; 自賠責保険 là bảo hiểm bắt buộc theo luật, còn 任意保険 là hợp đồng tự nguyện với công ty bảo hiểm. Chu kỳ, 自動車重量税 và phí 自賠責 phụ thuộc loại xe và có thể thay đổi — kiểm tra nguồn chính thức của MLIT trước khi làm.',
-      sourceVerifiedAt: '2026-07-11',
-      nextReviewAt: '2026-10-31',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'low',
       whenToAskExpert: [
         'Xe không đạt chuẩn và garage báo giá sửa lớn → xin báo giá chi tiết, so sánh garage khác trước khi đồng ý.',
@@ -55,7 +55,7 @@ const carShakenInsurance: AdminGuide = {
     ],
     estimatedTime: 'Đưa xe vào garage: thường 1–3 ngày tùy tình trạng và lịch. Tự làm ユーザー車検: có thể hoàn thành trong 1 ngày nếu chuẩn bị đủ.',
     fees: [
-      '自賠責保険: phí bắt buộc theo loại xe và thời hạn bảo hiểm; kiểm tra bảng phí chính thức tại thời điểm làm vì mức phí có thể thay đổi.',
+      '自賠責保険: phí bắt buộc theo loại xe và thời hạn bảo hiểm. Bảng phí mới (損害保険料率算出機構) áp dụng cho hợp đồng bắt đầu từ 01/11/2026 — kiểm tra bảng phí chính thức tại thời điểm làm.',
       'Phí nhà nước gồm 検査手数料 và 自動車重量税; mức cụ thể phụ thuộc loại xe, trọng lượng, tuổi xe, giảm thuế/eco car và cách nộp.',
       'Phí sửa chữa/thay linh kiện để đạt chuẩn (nếu có): biến động lớn — xác nhận rõ với garage trước khi đồng ý.',
       'Tổng thực tế (garage làm hộ): thường 60.000–150.000 yên tùy xe và tình trạng kỹ thuật.',
