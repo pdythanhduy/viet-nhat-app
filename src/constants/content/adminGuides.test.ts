@@ -553,6 +553,28 @@ describe('ADMIN_GUIDES content quality', () => {
     }
   });
 
+  it('gives every guide a legal scope with a review date after its verification date', () => {
+    const missing = ADMIN_GUIDES.filter((guide) => !guide.legalScope).map((guide) => guide.id);
+    expect(missing).toEqual([]);
+
+    const backwards = ADMIN_GUIDES.filter(
+      (guide) => guide.legalScope && guide.legalScope.nextReviewAt < guide.legalScope.sourceVerifiedAt,
+    ).map((guide) => guide.id);
+    expect(backwards).toEqual([]);
+  });
+
+  it('has no guide more than 30 days past its review date', () => {
+    // Run `npm run content:review-due` to see what is due soon. A guide may
+    // sit up to 30 days past nextReviewAt before this fails, so a review
+    // batch can be planned without blocking unrelated work.
+    const graceMs = 30 * 24 * 60 * 60 * 1000;
+    const cutoff = new Date(Date.now() - graceMs).toISOString().slice(0, 10);
+    const overdue = ADMIN_GUIDES.filter(
+      (guide) => guide.legalScope && guide.legalScope.nextReviewAt < cutoff,
+    ).map((guide) => `${guide.id} (nextReviewAt ${guide.legalScope?.nextReviewAt})`);
+    expect(overdue).toEqual([]);
+  });
+
   it('keeps legal scope and quick action metadata complete when present', () => {
     for (const guide of ADMIN_GUIDES) {
       if (guide.legalScope) {
