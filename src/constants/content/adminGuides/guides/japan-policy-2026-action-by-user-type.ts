@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const japanPolicy2026ActionByUserType: AdminGuide = {
     id: 'japan-policy-2026-action-by-user-type',
     category: 'visa',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Chính sách 2026: Hành động theo từng nhóm người dùng',
     titleJp: '2026年制度変更：対象者別アクションガイド',
@@ -12,6 +12,17 @@ const japanPolicy2026ActionByUserType: AdminGuide = {
     description: 'Bản tóm tắt thực hành theo 2 nhóm: (1) người đang sống tại Nhật, (2) người chuẩn bị vào Nhật. Nội dung bám theo cập nhật chính thức của ISA/MOFA.',
     heroImage: require('../../../../../assets/content/daily-life/ag_policy-action_hero.jpg'),
     heroImageCaption: 'Việc cần làm theo nhóm đối tượng trong năm 2026',
+    legalScope: {
+      jurisdiction: 'national',
+      jurisdictionNote: 'Tổng hợp các thay đổi do 出入国在留管理庁 (ISA) và 外務省 (MOFA) áp dụng toàn quốc: phí lưu trú mới và hướng dẫn xét vĩnh trú từ 01/10/2026, 育成就労 từ 01/04/2027, eVISA cho visa ngắn hạn. Đây là bản tóm tắt — điều kiện chi tiết nằm ở guide riêng của từng thủ tục và trang ISA/MOFA tại ngày nộp.',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-01-31',
+      riskLevel: 'medium',
+      whenToAskExpert: [
+        'Bạn đang ở giữa hai mốc (vd nộp hồ sơ trước 01/04/2027 nhưng được xét sau) và không rõ áp dụng quy định cũ hay mới → hỏi ISA hoặc 行政書士 chuyên 入管.',
+        'Bạn định xin vĩnh trú hoặc nhập tịch nhưng chưa chắc đủ số năm, thuế, 年金 theo tiêu chuẩn mới → hỏi 行政書士 / 法務局 trước khi chuẩn bị giấy tờ.',
+      ],
+    },
     whoIsThisFor: [
       'Người cần danh sách việc cần làm ngay, không chỉ đọc tin chính sách.',
       'Người đang ở Nhật muốn tránh nộp sai mẫu, sai mốc thời gian.',
@@ -95,7 +106,7 @@ const japanPolicy2026ActionByUserType: AdminGuide = {
         title: 'Chốt lại mốc pháp lý quan trọng',
         description: 'Mốc vận hành chính của 育成就労/điều chỉnh lớn liên quan 特定技能 là 01/04/2027; năm 2026 có các thủ tục nộp trước hiệu lực. Từ 01/10/2026 đã áp dụng: phí gia hạn / đổi tư cách theo thời hạn được cấp, phí vĩnh trú 200,000 yên, và hướng dẫn xét vĩnh trú mới (áp dụng đầy đủ cho hồ sơ nộp từ 01/04/2027) — xem guide `japan-policy-update-2026-foreign-residents`.',
         documents: [],
-        tip: 'Khi quyết định hồ sơ, luôn kiểm tra lại ngày hiệu lực ở trang nguồn.',
+        tip: 'Khi quyết định hồ sơ, luôn kiểm tra lại ngày hiệu lực ở trang nguồn. Nếu tính đến nhập tịch: từ 01/04/2026 法務省 đã siết cách xét 帰化 (về nguyên tắc ở Nhật khoảng 10 năm trở lên) — xem guide naturalization-kika.',
       },
     ],
   };

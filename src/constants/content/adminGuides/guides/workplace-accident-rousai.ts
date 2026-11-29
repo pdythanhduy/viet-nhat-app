@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const workplaceAccidentRousai: AdminGuide = {
     id: 'workplace-accident-rousai',
     category: 'health',
-    lastVerified: '2026-08-22',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: 'Tai nạn lao động (労災) — quyền lợi và thủ tục',
     titleJp: '労働災害・労災保険の申請手続き',
@@ -13,8 +13,8 @@ const workplaceAccidentRousai: AdminGuide = {
     legalScope: {
       jurisdiction: 'national',
       jurisdictionNote: '労災保険 là chế độ bảo hiểm tai nạn lao động cấp quốc gia do 厚生労働省 quản lý; hồ sơ nộp qua công ty hoặc tự nộp tại 労働基準監督署 phụ trách nơi làm việc, áp dụng như nhau cho người nước ngoài làm việc hợp pháp. Mức hưởng và mẫu đơn (様式第5号, 様式第8号...) theo quy định chung toàn quốc — kiểm tra nguồn chính thức của 厚生労働省 trước khi nộp.',
-      sourceVerifiedAt: '2026-08-22',
-      nextReviewAt: '2026-11-15',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'high',
       whenToAskExpert: [
         'Công ty từ chối ký đơn, che giấu tai nạn hoặc ép dùng 健康保険 thay 労災 → tự nộp tại 労働基準監督署 và hỏi FRESC/quầy tư vấn lao động cho người nước ngoài.',
@@ -96,7 +96,7 @@ const workplaceAccidentRousai: AdminGuide = {
       {
         step: 3,
         title: 'Các quyền lợi 労災 có thể nhận',
-        description: '療養補償給付: chi trả toàn bộ chi phí điều trị tại bệnh viện có nhận 労災 — không giới hạn thời gian điều trị.\n\n休業補償給付: nếu phải nghỉ làm từ 4 ngày trở lên do tai nạn, nhận 80% lương ngày trung bình (60% từ 労災 + 20% từ công ty) kể từ ngày thứ 4. Ba ngày đầu tiên công ty bồi thường trực tiếp (休業補償).\n\n障害補償給付: nếu để lại di chứng sau điều trị, nhận trợ cấp tàn tật theo cấp độ (1–14 cấp).\n\n遺族補償給付: nếu tử vong do tai nạn lao động, gia đình được nhận trợ cấp.',
+        description: '療養補償給付: chi trả toàn bộ chi phí điều trị tại bệnh viện có nhận 労災 — không giới hạn thời gian điều trị.\n\n休業補償給付: nếu phải nghỉ làm từ 4 ngày trở lên do tai nạn, nhận khoảng 80% lương ngày trung bình kể từ ngày thứ 4 — gồm 60% 休業補償給付 + 20% 休業特別支給金, cả hai đều do 労災保険 chi trả (không phải công ty). Ba ngày đầu (待期期間): nếu là tai nạn trong lúc làm việc (業務災害), công ty có nghĩa vụ bồi thường trực tiếp tối thiểu 60%; nếu là tai nạn trên đường đi làm (通勤災害), công ty không có nghĩa vụ này.\n\n障害補償給付: nếu để lại di chứng sau điều trị, nhận trợ cấp tàn tật theo cấp độ (1–14 cấp).\n\n遺族補償給付: nếu tử vong do tai nạn lao động, gia đình được nhận trợ cấp.',
         documents: [
           'Giấy chứng nhận của bác sĩ (診断書)',
           'Mẫu đơn 労災 theo từng loại quyền lợi (lấy tại công ty hoặc 労働基準監督署)',

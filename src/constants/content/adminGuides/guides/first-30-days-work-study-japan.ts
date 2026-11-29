@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const first30DaysWorkStudyJapan: AdminGuide = {
     id: 'first-30-days-work-study-japan',
     category: 'daily-law',
-    lastVerified: '2026-07-11',
+    lastVerified: '2026-11-29',
     priority: 'high',
     title: '30 ngày đầu đi làm / đi học ở Nhật',
     titleJp: '来日後30日間の仕事・学校チェック',
@@ -23,8 +23,8 @@ const first30DaysWorkStudyJapan: AdminGuide = {
     legalScope: {
       jurisdiction: 'mixed',
       jurisdictionNote: 'Checklist tổng hợp nhiều mảng: hợp đồng lao động/trường học, ngân hàng, SIM, bảo hiểm và giấy tờ cư trú — mỗi mảng do cơ quan khác nhau quản lý (công ty/trường, municipal office, nhà cung cấp dịch vụ). Thủ tục cụ thể khác nhau theo nơi ở và nơi làm/học — kiểm tra nguồn chính thức hoặc guide chi tiết của từng mảng.',
-      sourceVerifiedAt: '2026-07-11',
-      nextReviewAt: '2026-10-31',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-05-31',
       riskLevel: 'low',
       whenToAskExpert: [
         'Giờ làm, việc thực tế, OT hoặc cách tính lương không khớp hợp đồng → hỏi công ty sớm; nếu không giải quyết được, hỏi 総合労働相談コーナー.',
@@ -117,7 +117,7 @@ const first30DaysWorkStudyJapan: AdminGuide = {
         description: 'Sau khi cuộc sống chạy thật, hãy rà lại những thứ tưởng đã xong: địa chỉ, bảo hiểm, thư từ, ngân hàng, sim, internet, lịch rác, nhận hàng.',
         documents: [
           'Thẻ cư trú',
-          'Thẻ bảo hiểm hoặc My Number liên kết bảo hiểm',
+          'マイナ保険証 (thẻ My Number đã đăng ký bảo hiểm) hoặc 資格確認書',
           'Thông tin chuyển tiếp thư',
         ],
         tip: 'Tháng đầu là lúc lỗi nhỏ lộ ra rõ nhất. Cứ rà sớm thì sửa rất nhẹ.',

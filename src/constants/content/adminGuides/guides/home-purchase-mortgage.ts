@@ -3,7 +3,7 @@ import type { AdminGuide } from '../../../../types/content';
 const homePurchaseMortgage: AdminGuide = {
     id: 'home-purchase-mortgage',
     category: 'money',
-    lastVerified: '2026-08-21',
+    lastVerified: '2026-11-29',
     priority: 'normal',
     title: 'Mua nhà và vay 住宅ローン tại Nhật',
     titleJp: '外国人の住宅購入・住宅ローン・ローン控除',
@@ -13,8 +13,8 @@ const homePurchaseMortgage: AdminGuide = {
     legalScope: {
       jurisdiction: 'mixed',
       jurisdictionNote: '住宅ローン控除 theo quy định thuế quốc gia của 国税庁 (năm đầu tự 確定申告 tại 税務署/e-Tax); đăng ký quyền sở hữu và thế chấp qua 法務局/司法書士. Điều kiện vay do từng ngân hàng/フラット35 tự đặt, còn 住民票, 印鑑証明書 và 不動産取得税 hỏi tại municipal office — kiểm tra nguồn chính thức của 国税庁 trước khi khai.',
-      sourceVerifiedAt: '2026-08-21',
-      nextReviewAt: '2026-11-15',
+      sourceVerifiedAt: '2026-11-29',
+      nextReviewAt: '2027-01-31',
       riskLevel: 'high',
       whenToAskExpert: [
         'Trước khi ký 売買契約 và nộp 手付金 → nhờ 司法書士 hoặc luật sư kiểm tra điều khoản ローン特約 và 重要事項説明書.',
@@ -107,7 +107,7 @@ const homePurchaseMortgage: AdminGuide = {
       {
         step: 4,
         title: '住宅ローン控除 — khấu trừ thuế cho người vay',
-        description: '住宅ローン控除 (住宅借入金等特別控除) là ưu đãi thuế lớn: hàng năm được khấu trừ 0.7% số dư khoản vay ra khỏi thuế thu nhập — áp dụng trong 13 năm với nhà mới đủ tiêu chuẩn năng lượng.\n\nVí dụ: dư nợ 30 triệu yên → khấu trừ 210,000 yên/năm khỏi thuế thu nhập phải nộp.\n\nĐiều kiện: nhà dùng để ở chính (居住用), vay từ tổ chức tài chính hợp lệ, diện tích ≥50m² (hoặc ≥40m² với một số trường hợp), thu nhập năm ≤2,000 vạn yên.\n\nNăm đầu: bắt buộc tự làm 確定申告 để đăng ký quyền lợi này. Từ năm 2 trở đi: công ty làm hộ qua 年末調整 với giấy tờ bạn cung cấp.',
+        description: '住宅ローン控除 (住宅借入金等特別控除) là ưu đãi thuế lớn: hàng năm được khấu trừ 0.7% số dư khoản vay ra khỏi thuế thu nhập — áp dụng trong 13 năm với nhà mới đủ tiêu chuẩn năng lượng.\n\nVí dụ: dư nợ 30 triệu yên → khấu trừ 210,000 yên/năm khỏi thuế thu nhập phải nộp.\n\nĐiều kiện: nhà dùng để ở chính (居住用), vay từ tổ chức tài chính hợp lệ, diện tích ≥50m² và thu nhập năm ≤2,000 vạn yên (hoặc 40–50m² nếu thu nhập ≤1,000 vạn yên, áp dụng với nhà mới nhận giấy phép xây dựng trong hạn quy định). Chế độ hiện áp dụng cho nhà dọn vào ở đến hết 31/12/2030.\n\nLưu ý: nhà mới KHÔNG đạt tiêu chuẩn tiết kiệm năng lượng (その他の住宅) dọn vào từ 2024 về nguyên tắc không được khấu trừ; mức dư nợ tối đa được tính phụ thuộc loại nhà (認定住宅 / ZEH / 省エネ基準) và năm dọn vào — hỏi bên bán giấy chứng nhận tiêu chuẩn năng lượng trước khi ký.\n\nNăm đầu: bắt buộc tự làm 確定申告 để đăng ký quyền lợi này. Từ năm 2 trở đi: công ty làm hộ qua 年末調整 với giấy tờ bạn cung cấp.',
         documents: [
           '住宅取得資金に係る借入金の年末残高等証明書 (ngân hàng gửi cuối năm)',
           '登記事項証明書 (chứng nhận đăng ký quyền sở hữu)',
