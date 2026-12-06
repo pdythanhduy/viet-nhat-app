@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chuyển nhà ở Nhật cần làm gì? | Cẩm Nang Việt Nhật</title>
+  <meta name="description" content="Checklist chuyển nhà ở Nhật bằng tiếng Việt. Xem khi nào cần 転出届, 転入届, 転居届, mang gì ra 役所 và cách chuyển tiếp thư.">
+  <link rel="canonical" href="https://pdythanhduy.github.io/viet-nhat-app/chuyen-nha-o-nhat/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Chuyển nhà ở Nhật cần làm gì?">
+  <meta property="og:description" content="Việc cần làm trước và sau khi dọn nhà, giấy tờ mang ra 役所 và checklist có thể đánh dấu ngay.">
+  <meta property="og:url" content="https://pdythanhduy.github.io/viet-nhat-app/chuyen-nha-o-nhat/">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f7f1;
+      --card: #fff;
+      --ink: #192d26;
+      --muted: #50635a;
+      --green: #155846;
+      --line: #d0dad0;
+      --tint: #e5eee4;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 Arial, sans-serif; }
+    a { color: var(--green); text-underline-offset: .18em; }
+    :focus-visible { outline: 3px solid #9b4c12; outline-offset: 4px; }
+    .wrap { max-width: 720px; margin: auto; padding-inline: clamp(16px, 5vw, 32px); }
+    .brand { display: inline-block; padding-block: 18px; font-weight: 750; }
+    .intro { padding-block: 19px 20px; }
+    h1, h2 { line-height: 1.15; }
+    h1 { font-size: clamp(2rem, 7vw, 3.5rem); letter-spacing: -.04em; margin: 0 0 14px; }
+    h2 { font-size: clamp(1.25rem, 4vw, 1.55rem); margin: 0 0 12px; }
+    p { margin: 0; }
+    .intro > p, .panel > p { color: var(--muted); }
+    .intro > p { max-width: 48ch; }
+    .panel { margin-block: 0 16px; padding: clamp(16px, 4vw, 24px); border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+    .route { background: var(--tint); }
+    .route dl { display: grid; gap: 10px 18px; margin: 0; }
+    .route dt { font-weight: 750; }
+    .route dd { margin: 1px 0 0; }
+    .route > p { margin-top: 12px; font-size: .9rem; }
+    .progress { margin: 25px 0 12px; color: var(--muted); font-size: .9rem; }
+    .progress p { margin-bottom: 5px; }
+    progress { display: block; width: 100%; height: 8px; accent-color: var(--green); }
+    .task { display: flex; align-items: flex-start; gap: 11px; cursor: pointer; padding-block: 12px; }
+    .task + .task { border-top: 1px solid var(--line); }
+    .task:last-child { padding-bottom: 0; }
+    .task input { flex: 0 0 21px; width: 21px; height: 21px; margin: 2px 0 0; accent-color: var(--green); }
+    .task small { display: block; color: var(--muted); margin-top: 3px; font-size: .88rem; }
+    .task:has(input:checked) strong { color: var(--green); }
+    details { margin: 14px 0 22px; padding-inline: 5px; }
+    summary { cursor: pointer; color: var(--green); font-weight: 650; }
+    details p, details ul { margin: 8px 0 0; }
+    details ul { padding-left: 20px; }
+    footer { padding-block: 4px 26px; font-size: .85rem; color: var(--muted); }
+    .button { display: inline-block; margin-top: 14px; padding: 11px 17px; border-radius: 9px; background: var(--green); color: #fff; font-weight: 700; text-decoration: none; }
+    @media (min-width: 540px) { .route dl { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="wrap"><a class="brand" href="https://pdythanhduy.github.io/camnang-viet-nhat/">Cẩm Nang Việt Nhật</a></header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>Chuyển nhà ở Nhật<br>cần làm gì?</h1>
+      <p>Kiểm tra thủ tục đổi địa chỉ và đánh dấu từng việc trước, sau khi dọn nhà.</p>
+    </div>
+
+    <section class="panel route" aria-labelledby="route-title">
+      <h2 id="route-title">Bạn chuyển đi đâu?</h2>
+      <dl>
+        <div>
+          <dt>Trong cùng một địa phương</dt>
+          <dd>Thường nộp <b lang="ja">転居届</b> tại <span lang="ja">役所</span> sau khi dọn.</dd>
+        </div>
+        <div>
+          <dt>Sang địa phương khác</dt>
+          <dd>Báo chuyển đi (<b lang="ja">転出届</b>) ở nơi cũ, rồi báo chuyển đến (<b lang="ja">転入届</b>) ở nơi mới.</dd>
+        </div>
+      </dl>
+      <p>Nếu đổi quận trong cùng một thành phố lớn như Yokohama, hãy hỏi quận mới vì cách làm có thể khác.</p>
+    </section>
+
+    <div class="progress" id="progress-block" hidden>
+      <p id="progress-text" role="status"></p>
+      <progress id="progress" aria-label="Tiến độ checklist" value="0" max="8"></progress>
+    </div>
+
+    <div id="checklist">
+      <section class="panel" aria-labelledby="before-title">
+        <h2 id="before-title">Trước khi chuyển</h2>
+        <label class="task">
+          <input type="checkbox" name="lease">
+          <span><strong>Chốt ngày trả nhà và bàn giao chìa khóa</strong><small>Nếu thuê nhà, xem thời hạn báo trước trong hợp đồng và chụp ảnh hiện trạng trước khi bàn giao.</small></span>
+        </label>
+        <label class="task">
+          <input type="checkbox" name="utilities">
+          <span><strong>Hẹn ngừng hoặc chuyển điện, nước, gas và internet</strong><small>Kiểm tra ngày mở dịch vụ ở nhà mới. Hỏi nhà cung cấp gas xem có cần có mặt khi mở gas.</small></span>
+        </label>
+        <label class="task">
+          <input type="checkbox" name="move-out">
+          <span><strong>Kiểm tra và nộp <span lang="ja">転出届</span> nếu chuyển sang địa phương khác</strong><small>Nộp tại <span lang="ja">役所</span> nơi cũ hoặc qua <span lang="ja">マイナポータル</span> nếu đủ điều kiện. Giữ <span lang="ja">転出証明書</span> nếu được cấp.</small></span>
+        </label>
+        <label class="task">
+          <input type="checkbox" name="mail">
+          <span><strong>Đăng ký chuyển tiếp thư với Japan Post</strong><small>Đăng ký sớm tại bưu điện hoặc qua <span lang="ja">e転居</span>. Thời hạn chuyển tiếp là một năm kể từ ngày nộp.</small></span>
+        </label>
+      </section>
+
+      <section class="panel" aria-labelledby="after-title">
+        <h2 id="after-title">Sau khi chuyển</h2>
+        <label class="task">
+          <input type="checkbox" name="register">
+          <span><strong>Nộp <span lang="ja">転入届</span> hoặc <span lang="ja">転居届</span> trong 14 ngày</strong><small>Tính từ ngày bắt đầu sống ở nhà mới. Mang thẻ cư trú, thẻ My Number nếu có và giấy chuyển đi nếu được cấp. Xem danh sách giấy tờ của địa phương trước khi đi.</small></span>
+        </label>
+        <label class="task">
+          <input type="checkbox" name="cards">
+          <span><strong>Kiểm tra địa chỉ trên thẻ cư trú và thẻ My Number</strong><small>Hỏi tại quầy về giấy tờ của từng người chuyển cùng và thủ tục cập nhật các thẻ đang dùng.</small></span>
+        </label>
+        <label class="task">
+          <input type="checkbox" name="municipal">
+          <span><strong>Hỏi về bảo hiểm và các thủ tục của gia đình</strong><small>Nếu có liên quan, hỏi tại quầy về <span lang="ja">国民健康保険</span>, trường học hoặc trợ cấp cho con.</small></span>
+        </label>
+        <label class="task">
+          <input type="checkbox" name="contacts">
+          <span><strong>Báo địa chỉ mới cho nơi làm, trường và các dịch vụ</strong><small>Kiểm tra ngân hàng, điện thoại, bảo hiểm và đơn hàng đang giao.</small></span>
+        </label>
+      </section>
+    </div>
+
+    <details>
+      <summary>Câu tiếng Nhật để hỏi tại quầy</summary>
+      <p lang="ja">引っ越してきました。住所変更の手続きに必要な書類を教えてください。</p>
+      <p>Tôi vừa chuyển nhà đến. Anh/chị cho tôi biết cần giấy tờ gì để làm thủ tục đổi địa chỉ được không?</p>
+    </details>
+
+    <aside class="panel" aria-labelledby="app-title">
+      <h2 id="app-title">Xem chi tiết và đặt nhắc hạn trong app</h2>
+      <p>Tìm “Đăng ký cư trú khi mới chuyển đến” trong Cẩm Nang Việt Nhật để xem hướng dẫn điền giấy tờ và các mẫu câu tại quầy. Bạn có thể đặt nhắc riêng trong mục Ngày quan trọng.</p>
+      <a class="button" id="app-store" href="https://apps.apple.com/jp/app/id6762459919">Tải trên App Store</a>
+    </aside>
+
+    <details open>
+      <summary>Nguồn chính thức</summary>
+      <ul>
+        <li><a href="https://myna.go.jp/html/moving_oss_procedure_list.html">Myna Portal — danh sách thủ tục chuyển nhà</a></li>
+        <li><a href="https://www.digital.go.jp/policies/moving_onestop_service/faq-01">Cơ quan Kỹ thuật số Nhật — nộp hồ sơ qua Myna Portal</a></li>
+        <li><a href="https://www.moj.go.jp/isa/publications/faq/newimmiact_4_q-and-a_page3.html">Cục Quản lý xuất nhập cảnh — khai báo khi đổi nơi ở</a></li>
+        <li><a href="https://www.post.japanpost.jp/service/receive/relocation/">Japan Post — đổi địa chỉ và chuyển tiếp thư</a></li>
+      </ul>
+    </details>
+  </main>
+  <footer class="wrap">
+    Dấu tích được lưu trên trình duyệt hiện tại nếu trình duyệt cho phép. Trang đo lượt xem, lần bắt đầu đánh dấu và lần bấm App Store qua Aptabase.
+  </footer>
+  <script>
+    const checkboxes = [...document.querySelectorAll('#checklist input')];
+    const progress = document.getElementById('progress');
+    const progressText = document.getElementById('progress-text');
+    const storageKey = 'viet-nhat-moving-checklist-v1';
+    let canSave = true;
+
+    function updateProgress() {
+      const count = checkboxes.filter(box => box.checked).length;
+      progress.value = count;
+      progressText.textContent = `${count}/${checkboxes.length} việc đã đánh dấu`;
+    }
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey)) || [];
+      if (Array.isArray(saved)) {
+        checkboxes.forEach(box => { box.checked = saved.includes(box.name); });
+      }
+    } catch {
+      canSave = false;
+    }
+    progress.max = checkboxes.length;
+    updateProgress();
+    document.getElementById('progress-block').hidden = false;
+
+    const query = new URLSearchParams(location.search);
+    const allowedSources = ['facebook', 'tiktok', 'zalo', 'test', 'share'];
+    const source = allowedSources.includes(query.get('src')) ? query.get('src') : 'direct';
+    const sessionId = Math.floor(Date.now() / 1000).toString()
+      + Math.floor(Math.random() * 100000000).toString().padStart(8, '0');
+    const sent = new Set();
+
+    function track(eventName) {
+      if (location.origin !== 'https://pdythanhduy.github.io' || sent.has(eventName)) return;
+      sent.add(eventName);
+      fetch('https://eu.aptabase.com/api/v0/events', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'App-Key': 'A-EU-3715398860' },
+        credentials: 'omit',
+        keepalive: true,
+        body: JSON.stringify([{
+          timestamp: new Date().toISOString(),
+          sessionId,
+          eventName,
+          systemProps: { locale: 'vi', osName: 'Web', sdkVersion: 'moving-checklist@1.0.0', isDebug: source === 'test' },
+          props: { source },
+        }]),
+      }).catch(() => {});
+    }
+
+    track('moving_web_view');
+    document.getElementById('checklist').addEventListener('change', event => {
+      updateProgress();
+      if (canSave) {
+        try {
+          const selected = checkboxes.filter(box => box.checked).map(box => box.name);
+          localStorage.setItem(storageKey, JSON.stringify(selected));
+        } catch {
+          canSave = false;
+        }
+      }
+      if (event.target.checked) track('moving_checklist_started');
+    });
+    document.getElementById('app-store').addEventListener('click', () => track('moving_app_store_clicked'));
+  </script>
+</body>
+</html>
